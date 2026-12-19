@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "build:studio": "cd sanity && npx sanity build ../dist/studio -y",
+    "build:all": "npm run build && npm run build:studio",
     "lint": "eslint .",
     "preview": "vite preview"
   },

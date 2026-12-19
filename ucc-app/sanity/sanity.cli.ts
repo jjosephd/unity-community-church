@@ -5,5 +5,8 @@ export default defineCliConfig({
     projectId: 'hwaszqf8',
     dataset: 'production',
   },
+  project: {
+    basePath: '/studio',
+  },
   studioHost: 'ucc-studio',
 });
